@@ -2,14 +2,22 @@ The DjangoCMS-Oscar project combines the features of Django-CMS and Oscar Commer
 
 Features:
 
-Multi-site capability	 
+Multi-site capability
+	 
 Reusable Design 
+
 Approval Workflow (moderation) 
+
 Integrated Statistics	
+
 Link Management	
+
 Filterable table of contents	 
+
 Granular priviliges
+
 Distinct Frontend + Backend 
+
 Captcha	
 SSL	
 LDAP authentification	
