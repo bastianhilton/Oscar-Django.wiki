@@ -2,8 +2,8 @@ The DjangoCMS-Oscar project combines the features of Django-CMS and Oscar Commer
 
 Features:
 
-1Multi-site capability
-1. 1. 	 
+Multi-site capability
+	 
 1. 1. Reusable Design 
 
 1. 1. Approval Workflow (moderation) 
@@ -35,7 +35,6 @@ Features:
 1. 1. Controllable backup	
 
 1. 1. Open-Source Databases	MySQL, PostgreSQL, SQLite (+others)
-1. 1. 	 
 1. 1. Extensibility		 
 
 1. 1. Extensible	
@@ -75,7 +74,6 @@ Features:
 1. 1. Valid markup	
 
 1. 1. Frontend (templates) WCAG compliant
-1. 1. 	
 1. 1. Backend WCAG compliant	
 
 1. 1. Configurable URLs	
@@ -83,7 +81,6 @@ Features:
 1. 1. Meta data editable per page	
 
 1. 1. Standard content repository APIs
-1. 1. 	
 1. 1. Tagging	
 
 1. 1. Related Content	
@@ -141,9 +138,7 @@ Features:
 1. 1. Commercial Offers (services, training, hosting)	
 
 1. 1. Manuals and documentation		
-1. 1.  
 1. 1. Large developer community		
-1. 1.  
 1. 1. Developer conferences		 
 
 1. 1. Public user/developer platform
