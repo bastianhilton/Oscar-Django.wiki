@@ -1,0 +1,3 @@
+Welcome to the djangocms-oscar wiki!
+
+Hello I'm a Web Designer with a passion to create beautiful and meaningful website designs. I've attempted to use various different backends to power my ecommerce websites from Magento to WooCommerce, yet nothing worked the way I wanted. My growing interest in Python and its easy to learn code, pluggable architecture, and scalability is what led me to try to make my own ecommerce backend. Thus, this project was created from Django CMS and Oscar. While I'm not attempting to replace either of the two projects, nor take credit for their amazing hard-work. I wanted something that allowed me to create a powerful backend that combines the best of content management and ecommerce. 
