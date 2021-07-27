@@ -94,7 +94,6 @@ Multi-site capability
 1. 1. Slideshow	
 
 1. 1. Newsletter and E-Mail Campaign Management
-1. 1. 	 
 1. 1. News & Blog	
 
 1. 1. Bulletin board	
@@ -104,7 +103,6 @@ Multi-site capability
 1. 1. Calendar / events	
 
 1. 1. Configurable user profiles
-1. 1. 	
 1. 1. Forms builder	
 
 1. 1. Social media	
@@ -132,7 +130,6 @@ Multi-site capability
 1. 1. Configurable page layout 
 
 1. 1. individual Design/Themes/.... possible without further knowledge
-1. 1. 	 
 1. 1. Sustainability/Support		 
 
 1. 1. Commercial Offers (services, training, hosting)	
