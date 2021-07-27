@@ -2,7 +2,7 @@ The DjangoCMS-Oscar project combines the features of Django-CMS and Oscar Commer
 
 Features:
 
-Multi-site capability
+1. Multi-site capability
 	 
 1. 1. Reusable Design 
 
@@ -14,7 +14,7 @@ Multi-site capability
 
 1. 1. Filterable table of contents	 
 
-1. 1. Granular priviliges
+1. 1. Granular privileges'
 
 1. 1. Distinct Frontend + Backend 
 
@@ -22,22 +22,19 @@ Multi-site capability
 
 1. 1. SSL	
 
-1. 1. LDAP authentification	
+1. 1. LDAP authentication	
 
 1. 1. Session management	
 
 1. 1. Response time for security issues	usually within 48h
-1. 1. 	 
 1. 1. Sandbox for development	
 
 1. 1. User registration with double opt-in	 
 
 1. 1. Controllable backup	
 
-1. 1. Open-Source Databases	MySQL, PostgreSQL, SQLite (+others)
+1. 1. Open-Source Databases(MySQL, PostgreSQL, SQLite (+others))
 1. 1. Extensibility		 
-
-1. 1. Extensible	
 
 1. 1. Customizable WYSIWYG editor	
 
@@ -121,8 +118,6 @@ Multi-site capability
 
 1. 1. Sitemap generator	 
 
-1. 1. Design		 
-
 1. 1. Free themes	
 
 1. 1. Commercial themes	 
@@ -140,7 +135,7 @@ Multi-site capability
 
 1. 1. Public user/developer platform
 
-1. 1. Support for multiple product types: subscriptions, variant products (different sizes or colours), dynamically priced (prices are provided by an external service), downloadable, customisable (adding customer’s design), digital, multi-lingual products and categories.
+1. 1. Support for multiple product types: subscriptions, variant products (different sizes or colours), dynamically priced (prices are provided by an external service), downloadable, customizable (adding customer’s design), digital, multi-lingual products and categories.
 
 1. 1. Support of any products number contained in large catalogs. There are production websites with more than 20 million products.
 
